@@ -16,4 +16,4 @@ https://github.com/TheBusyBiscuit/Slimefun4/wiki
 
 Might want to include some [add-on's](https://dev.bukkit.org/projects/slimefun/pages/addons) in the future.
 
-Requires [CS-CoreLib](https://dev.bukkit.org/projects/cs-corelib)
+Requires [CS-CoreLib](https://dev.bukkit.org/projects/cs-corelib).
