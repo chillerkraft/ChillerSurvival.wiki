@@ -1,6 +1,6 @@
 # INFO 🕮
 
-SEEMS LIKE I'M MISSING OUT WITHOUT THIS PLUGIN
+SEEMS LIKE I'M MISSING OUT WITHOUT THIS PLUGIN.
 
 https://www.spigotmc.org/resources/mcmmo.2445/
 
