@@ -9,3 +9,5 @@ https://www.spigotmc.org/resources/mcmmo.2445/
 ☐ PURCHASE
 
 ☐ POST DEFAULT CONFIG FILES
+
+# NOTES 🖋
