@@ -1,6 +1,6 @@
 # INFO 🕮
 
-The CORE of the server
+The CORE of the server.
 
 http://bukkit.gamepedia.com/CraftBukkit_Commands
 
