@@ -7,3 +7,7 @@ TO-DO ☐☒
 ☐ UPLOAD TO DROPBOX AND LINK TO SERVER
 
 ☐ PUT LOOT-TABLE INTO WORLD DATA FOLDERS
+
+# NOTES 🖋
+
+Try to make the guns work with CrackShot and/or SwornGuns ETC.
