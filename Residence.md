@@ -10,6 +10,6 @@ TO-DO ☐☒
 
 ☐ POST DEFAULT CONFIG FILES
 
-NOTES 🖊
+NOTES 🖋
 
-/res set <name> - Opens flag management GUI
+/res set (name) - Opens flag management GUI
