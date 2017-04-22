@@ -2,6 +2,8 @@
 
 The CORE of the server.
 
+https://bukkit.org/pages/about-us/
+
 http://bukkit.gamepedia.com/CraftBukkit_Commands
 
 http://minecraft.gamepedia.com/Server.properties
