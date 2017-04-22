@@ -1,6 +1,6 @@
 # INFO 🕮
 
-A PROMISING PLUGIN FOR LAND CLAIM
+A PROMISING PLUGIN FOR LAND CLAIM.
 
 https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-11.11480/
 
