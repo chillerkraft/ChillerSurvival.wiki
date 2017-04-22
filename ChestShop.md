@@ -4,7 +4,6 @@ https://dev.bukkit.org/projects/chestshop
 
 https://ci.minebench.de/job/ChestShop-3/
 
-
-TO-DO ☐☒
+# TO-DO ☐☒
 
 ☐ POST DEFAULT CONFIG FILES
