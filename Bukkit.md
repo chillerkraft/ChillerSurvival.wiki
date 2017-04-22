@@ -20,4 +20,4 @@ http://bukkit.gamepedia.com/Help.yml
 
 # NOTES 🖋
 
-Comes with [Spigot](https://www.spigotmc.org/wiki/spigot/).
+Included within [Spigot](https://www.spigotmc.org/wiki/spigot/).
