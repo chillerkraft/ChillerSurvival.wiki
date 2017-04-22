@@ -11,5 +11,3 @@ http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/2646006-
 ☐ PUT LOOT-TABLE INTO WORLD DATA FOLDERS
 
 # NOTES 🖋
-
-Try to make the guns work with CrackShot and/or SwornGuns ETC.
