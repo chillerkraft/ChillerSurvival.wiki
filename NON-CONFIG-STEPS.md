@@ -14,3 +14,4 @@
 
 🗹 Type (/region flag spawn farewell &aYou have left Spawn!) in the overworld.
 
+/region flag spawn fall-damage deny
