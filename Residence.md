@@ -10,7 +10,7 @@ https://github.com/Zrips/Residence/wiki
 
 # TO-DO ☐🗹
 
-☐ POST DEFAULT CONFIG FILES
+🗹 POST DEFAULT CONFIG FILES
 
 # NOTES 🖋
 
