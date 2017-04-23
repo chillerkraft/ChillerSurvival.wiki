@@ -16,7 +16,7 @@ http://bukkit.gamepedia.com/Help.yml
 
 # TO-DO ☐🗹
 
-☐ POST DEFAULT CONFIG FILES
+🗹 POST DEFAULT CONFIG FILES
 
 # NOTES 🖋
 
