@@ -1,0 +1,1 @@
+- Original spawn is at -233 68 241.
