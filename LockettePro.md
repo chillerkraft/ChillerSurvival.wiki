@@ -6,6 +6,6 @@ https://www.spigotmc.org/resources/lockettepro-uuid-support.20427/
 
 # TO-DO ☐🗹
 
-☐ POST DEFAULT CONFIG FILES
+🗹 POST DEFAULT CONFIG FILES
 
 # NOTES 🖋
