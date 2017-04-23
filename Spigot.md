@@ -6,7 +6,7 @@ https://www.spigotmc.org/wiki/spigot/
 
 # TO-DO ☐🗹
 
-☐ POST DEFAULT CONFIG FILES
+🗹 POST DEFAULT CONFIG FILES
 
 # NOTES 🖋
 
