@@ -8,6 +8,6 @@ https://ci.minebench.de/job/ChestShop-3/
 
 # TO-DO ☐🗹
 
-☐ POST DEFAULT CONFIG FILES
+🗹 POST DEFAULT CONFIG FILES
 
 # NOTES 🖋
