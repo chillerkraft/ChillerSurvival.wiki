@@ -2,6 +2,8 @@
 
 AntiCreeper v4.20
 
+BetterBeds #9
+
 Bukkit 1.11.2
 
 ChestShop #5
