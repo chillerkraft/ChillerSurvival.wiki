@@ -6,7 +6,7 @@
 
 🗹 Create region "spawn" 500 blocks around the vanilla spawn.
 
-🗹 Type (/region flag spawn creeper-explosion deny) in the overworld.
+🗹 Type (/region flag spawn mob-spawning deny) in the overworld.
 
 🗹 Type (/region flag spawn greeting &aYou have entered Spawn!) in the overworld.
 
