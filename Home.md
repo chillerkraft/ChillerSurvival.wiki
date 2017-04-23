@@ -6,7 +6,7 @@ Bukkit 1.11.2
 
 ChestShop #5
 
-ChestShop Notifier v1.2.1
+ChestShop Notifier #26
 
 CS-CoreLib v1.5.14
 
