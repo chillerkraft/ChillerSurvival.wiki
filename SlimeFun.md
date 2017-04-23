@@ -8,7 +8,7 @@ https://github.com/TheBusyBiscuit/Slimefun4/wiki
 
 # TO-DO ☐🗹
 
-☐ POST DEFAULT CONFIG FILES
+🗹 POST DEFAULT CONFIG FILES
 
 ☐ CONFIRM COMPATIBILITY WITH ALL PLUGINS
 
