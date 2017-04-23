@@ -1,6 +1,6 @@
 # INFO 🕮
 
-SEEMS LIKE I'M MISSING OUT WITHOUT THIS PLUGIN.
+Seems like I'm missing out without this plugin.
 
 https://www.spigotmc.org/resources/mcmmo.2445/
 
