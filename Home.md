@@ -12,6 +12,8 @@ ChestShop Notifier #26
 
 CS-CoreLib v1.5.14
 
+EnderdragonRespawner v1.4
+
 EssentialsX #469
 
 ItemBound v1.4.4
@@ -21,3 +23,19 @@ KillerMoney v4.0.2
 LibsDisguises #114
 
 LockettePro v2.7.0
+
+LuckPerms #3.1.25
+
+ProtocolLib #354
+
+RandomCoords v0.5.7
+
+Residence v4.6.1.4
+
+SlimeFun v4.1.6
+
+Vault v1.5.6
+
+WorldEdit #3682
+
+WorldGuard #1703
