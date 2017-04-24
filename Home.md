@@ -4,7 +4,9 @@ AntiCreeper v4.20
 
 BetterBeds #9
 
-Bukkit 1.11.2
+BuildTools #59
+
+Bukkit v1.11.2
 
 ChestShop #5
 
@@ -33,6 +35,8 @@ RandomCoords v0.5.7
 Residence v4.6.1.4
 
 SlimeFun v4.1.6
+
+Spigot v1.11.2
 
 Vault v1.5.6
 
