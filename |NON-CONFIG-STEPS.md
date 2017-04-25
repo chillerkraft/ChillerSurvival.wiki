@@ -7,11 +7,3 @@
 🗹 Do (/setworldspawn) and (/spawn) in village at 68 70 507.
 
 🗹 Create region "spawn" 250 blocks around spawn.
-
-🗹 Type (/region flag spawn mob-spawning deny) in the overworld.
-
-🗹 Type (/region flag spawn greeting &aYou have entered Spawn!) in the overworld.
-
-🗹 Type (/region flag spawn farewell &aYou have left Spawn!) in the overworld.
-
-/region flag spawn fall-damage deny
