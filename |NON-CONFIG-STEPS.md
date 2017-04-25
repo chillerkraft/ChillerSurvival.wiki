@@ -7,3 +7,5 @@
 🗹 Do (/setworldspawn) and (/spawn) in village at 68 70 507.
 
 🗹 Create region "spawn" 250 blocks around spawn.
+
+🗹 Put ItemBound's loot-table into world data folders.
