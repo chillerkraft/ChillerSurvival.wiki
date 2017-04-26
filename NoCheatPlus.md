@@ -1,6 +1,6 @@
 # INFO 🕮
 
-The BEST way to stop Cheaters.
+The BEST way to prevent Cheating on Server.
 
 https://www.spigotmc.org/resources/nocheatplus2015-07-25.26/
 
