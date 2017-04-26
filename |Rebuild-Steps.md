@@ -1,0 +1,3 @@
+- Remove files
+
+- Configure Multicraft
