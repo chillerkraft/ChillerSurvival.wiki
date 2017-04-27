@@ -1,6 +1,6 @@
 # INFO 🕮
 
-I use this plugin to stop item drops from burning.
+I use this plugin to stop item drops from being destroyed by fire.
 
 https://www.spigotmc.org/resources/anticreeper.23174/
 
