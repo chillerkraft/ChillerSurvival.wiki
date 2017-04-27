@@ -28,13 +28,15 @@ LockettePro v2.7.0
 
 LuckPerms #3.1.25
 
+NoCheatPlus #1088
+
 ProtocolLib #354
 
 RandomCoords v0.5.7
 
 Residence v4.6.1.4
 
-SlimeFun v4.1.6
+SlimeFun v4.1.7
 
 Spigot v1.11.2
 
