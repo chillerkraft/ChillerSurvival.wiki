@@ -1,6 +1,6 @@
 # INFO 🕮
 
-Killing mobs with this plugin can: Get you paid; Get you charged; Drop custom items; and Run commands.
+Killing mobs with this plugin can: Get you paid/charged, Drop custom items, and Run commands.
 
 https://www.spigotmc.org/resources/killermoney.485/
 
