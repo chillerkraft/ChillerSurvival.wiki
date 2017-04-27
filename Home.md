@@ -2,6 +2,8 @@
 
 AntiCreeper v4.20
 
+AntiFire v2.9.1
+
 BetterBeds #9
 
 BuildTools #59
