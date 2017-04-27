@@ -32,6 +32,8 @@ LockettePro v2.7.0
 
 LuckPerms #180
 
+Multiverse-Core #725
+
 NoCheatPlus #1088
 
 ProtocolLib #354
