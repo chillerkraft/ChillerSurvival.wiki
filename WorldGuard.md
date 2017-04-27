@@ -13,3 +13,5 @@ http://wiki.sk89q.com/wiki/WorldGuard
 🗹 POST DEFAULT CONFIG FILES
 
 # NOTES 🖋
+
+- Not in use. Unknown how it's compatible with Residence.
