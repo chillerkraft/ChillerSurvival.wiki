@@ -28,7 +28,7 @@ LibsDisguises #114
 
 LockettePro v2.7.0
 
-LuckPerms #3.1.25
+LuckPerms #180
 
 NoCheatPlus #1088
 
