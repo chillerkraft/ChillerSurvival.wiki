@@ -8,4 +8,6 @@ https://www.spigotmc.org/resources/killermoney.485/
 
 🗹 POST DEFAULT CONFIG FILES
 
+☐ FINE-TUNE THE ENTITIES CONFIG
+
 # NOTES 🖋
