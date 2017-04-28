@@ -36,6 +36,8 @@ LockettePro v2.7.0
 
 LuckPerms #180
 
+MCMMO v1.5.07
+
 Multiverse-Core #725
 
 NoCheatPlus #1088
