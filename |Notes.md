@@ -16,4 +16,4 @@
 
 - Create res "Fortress" 250 blocks out from the end portal.
 
-- Make warp Spawn and Fortress.
+- Make warp Spawn and EndPortal.
