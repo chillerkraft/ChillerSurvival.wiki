@@ -6,6 +6,8 @@ AntiFire v2.9.1
 
 BetterBeds #9
 
+boosCooldowns v3.13.3
+
 BuildTools #59
 
 Bukkit v1.11.2
