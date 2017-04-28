@@ -10,4 +10,6 @@
 
 - Original spawn is at -175, 70, 132.
 
-- Create res "spawn" 500 blocks around server spawn-point.
+- Create res "spawn" 500 blocks around server spawn-point. (/res auto with a lot of money)
+
+- Set res spawn flag "nmonsters" to false
