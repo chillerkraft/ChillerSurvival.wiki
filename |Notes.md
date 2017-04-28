@@ -10,6 +10,10 @@
 
 - Original spawn is at -175, 70, 132.
 
-- Create res "spawn" 500 blocks around server spawn-point. (/res auto with a lot of money)
+- Create res "Spawn" 500 blocks around server spawn-point. (/res auto with a lot of money)
 
-- Set res spawn flag "nmonsters" to false
+- Set res Spawn flag "nmonsters" to false
+
+- Create res "Fortress" 250 blocks out from the end portal.
+
+- Make warp Spawn and Fortress.
