@@ -17,3 +17,7 @@
 - Create res "Fortress" 250 blocks out from the end portal.
 
 - Make warp Spawn and EndPortal.
+
+- Create random teleportation portal near Spawn.
+
+- Put signs on portal: Buy 1 Wolf $20, Buy 1 Bone $4.
