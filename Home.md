@@ -40,7 +40,7 @@ mcMMO v1.5.07
 
 Multiverse-Core #725
 
-NoCheatPlus #1088
+NoCheatPlus #1089
 
 ProtocolLib #357
 
