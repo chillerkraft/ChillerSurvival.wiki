@@ -42,7 +42,7 @@ Multiverse-Core #725
 
 NoCheatPlus #1088
 
-ProtocolLib #354
+ProtocolLib #357
 
 RandomCoords v0.5.7
 
