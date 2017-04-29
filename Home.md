@@ -48,6 +48,8 @@ RandomCoords v0.5.7
 
 Residence v4.6.1.4
 
+ServerListPlus v3.4.7
+
 SlimeFun v4.1.7
 
 Spigot v1.11.2
