@@ -6,6 +6,6 @@
 
 ![](http://i.imgur.com/WOB9zG6.png)
 
-![](http://i.imgur.com/xrk3fGg.png)
+![](http://i.imgur.com/xrk3fGg.png) CURRENT server-icon.png
 
 ![](http://i.imgur.com/aYWP9My.png)
