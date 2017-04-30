@@ -10,4 +10,4 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1286593-
 
 # NOTES 🖋
 
-- /dynmap fullrender
+https://github.com/webbukkit/dynmap/wiki/Commands
