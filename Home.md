@@ -20,6 +20,8 @@ ChestShop Notifier #26
 
 CS-CoreLib v1.5.14
 
+Dynmap v2.4
+
 EditableSign v2.4.1
 
 EnderdragonRespawner v1.4
