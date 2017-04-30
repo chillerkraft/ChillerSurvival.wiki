@@ -6,6 +6,8 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1286593-
 
 # TO-DO ☐🗹
 
-☐ POST DEFAULT CONFIG FILES
+🗹 POST DEFAULT CONFIG FILES
 
 # NOTES 🖋
+
+- /dynmap fullrender
