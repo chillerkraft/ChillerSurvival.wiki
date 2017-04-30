@@ -42,11 +42,15 @@ Multiverse-Core #725
 
 NoCheatPlus #1089
 
+PlaceholderAPI v2.7.1
+
 ProtocolLib #357
 
 RandomCoords v0.5.7
 
 Residence v4.6.1.4
+
+Scoreboard v1.3.4
 
 ServerListPlus v3.4.7
 
