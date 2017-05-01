@@ -32,7 +32,7 @@ ItemBound v1.4.4
 
 KillerMoney v4.0.2
 
-LibsDisguises #114
+LibsDisguises #116
 
 LockettePro v2.7.0
 
