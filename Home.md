@@ -62,9 +62,9 @@ Residence v4.6.1.4
 
 SafeTrade v1.0.13
 
-Scoreboard v1.3.4
+Scoreboard v1.3.4 (not in use)
 
-ServerListPlus v3.4.7
+ServerListPlus v3.4.7 (not in use)
 
 SlimeFun v4.1.7
 
@@ -74,4 +74,4 @@ Vault v1.5.6
 
 WorldEdit #3682
 
-WorldGuard #1703
+WorldGuard #1703 (not in use)
