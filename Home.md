@@ -1,5 +1,7 @@
 # Welcome to the ChillerSurvival wiki!
 
+AnimatedScoreboard v0.0.7
+
 AntiCreeper v4.20
 
 AntiFire v2.9.1
@@ -20,6 +22,8 @@ ChestShop Notifier #26
 
 CompatNoCheatPlus #88
 
+CrackShot v0.98.5
+
 CS-CoreLib v1.5.14
 
 Dynmap v2.4
@@ -29,6 +33,8 @@ EditableSign v2.4.1
 EnderdragonRespawner v1.4
 
 EssentialsX #469
+
+HolographicDisplays v2.2.5
 
 ItemBound v1.4.4
 
@@ -53,6 +59,8 @@ ProtocolLib #357
 RandomCoords v0.5.8
 
 Residence v4.6.1.4
+
+SafeTrade v1.0.13
 
 Scoreboard v1.3.4
 
