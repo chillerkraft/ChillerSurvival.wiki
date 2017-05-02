@@ -18,6 +18,8 @@ ChestShop #7
 
 ChestShop Notifier #26
 
+CompatNoCheatPlus #88
+
 CS-CoreLib v1.5.14
 
 Dynmap v2.4
@@ -42,7 +44,7 @@ mcMMO v1.5.07
 
 Multiverse-Core #725
 
-NoCheatPlus #1089
+NoCheatPlus #1091
 
 PlaceholderAPI v2.7.1
 
