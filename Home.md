@@ -38,6 +38,8 @@ EssentialsX #469
 
 HolographicDisplays v2.2.5
 
+InventoryFull v1.8
+
 ItemBound v1.4.4
 
 KillerMoney v4.0.2
