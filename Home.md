@@ -16,6 +16,8 @@ Bukkit v1.11.2
 
 ChatColor+ v4.7
 
+ChatControl v5.4.6
+
 ChestShop #7
 
 ChestShop Notifier #26
