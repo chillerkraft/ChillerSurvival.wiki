@@ -28,6 +28,8 @@ CrackShot v0.98.5
 
 CS-CoreLib v1.5.14
 
+DynamicSigns v3.27.0
+
 Dynmap v2.4
 
 EditableSign v2.4.1
@@ -54,6 +56,8 @@ mcMMO v1.5.07
 
 Multiverse-Core #725
 
+MVdWPlaceholderAPI v1.0.1
+
 NoCheatPlus #1094
 
 PlaceholderAPI v2.7.1
@@ -73,6 +77,8 @@ ServerListPlus v3.4.7 (not in use)
 SlimeFun v4.1.7
 
 Spigot v1.11.2
+
+Tab v5.15.0
 
 Vault v1.5.6
 
