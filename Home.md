@@ -54,7 +54,7 @@ mcMMO v1.5.07
 
 Multiverse-Core #725
 
-NoCheatPlus #1091
+NoCheatPlus #1094
 
 PlaceholderAPI v2.7.1
 
