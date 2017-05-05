@@ -34,6 +34,8 @@ CraftBook #149
 
 CS-CoreLib v1.5.14
 
+CTSNC v11.5
+
 DynamicSigns v3.27.0
 
 Dynmap v2.4
