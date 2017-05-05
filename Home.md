@@ -22,7 +22,7 @@ ChatColor+ v4.7
 
 ChatControl v5.4.6
 
-ChestShop #7
+ChestShop #8
 
 ChestShop Notifier #26
 
@@ -42,7 +42,7 @@ EditableSign v2.4.1
 
 EnderdragonRespawner v1.4
 
-EssentialsX #469
+EssentialsX #471
 
 ExoticGarden v1.6.3
 
@@ -60,7 +60,7 @@ LibsDisguises #116
 
 LockettePro v2.7.0
 
-LuckPerms #180
+LuckPerms #181
 
 mcMMO v1.5.07
 
@@ -68,7 +68,7 @@ Multiverse-Core #725
 
 MVdWPlaceholderAPI v1.0.1
 
-NoCheatPlus #1094
+NoCheatPlus #1099
 
 PlaceholderAPI v2.7.1
 
@@ -93,6 +93,8 @@ Spigot v1.11.2
 Tab v5.15.0
 
 Vault v1.5.6
+
+WorldBorder v1.8.7
 
 WorldEdit #3682
 
