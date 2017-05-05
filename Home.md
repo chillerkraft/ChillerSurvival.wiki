@@ -6,6 +6,10 @@ AntiCreeper v4.20
 
 AntiFire v2.9.1
 
+AsyncWorldEdit v3.4.9
+
+AutoPickup v5.0.3
+
 BetterBeds #9
 
 boosCooldowns v3.13.3
@@ -26,6 +30,8 @@ CompatNoCheatPlus #88
 
 CrackShot v0.98.5
 
+CraftBook #149
+
 CS-CoreLib v1.5.14
 
 DynamicSigns v3.27.0
@@ -37,6 +43,10 @@ EditableSign v2.4.1
 EnderdragonRespawner v1.4
 
 EssentialsX #469
+
+ExoticGarden v1.6.3
+
+Gun Fun v1.0.4
 
 HolographicDisplays v2.2.5
 
@@ -75,6 +85,8 @@ Scoreboard v1.3.4 (not in use)
 ServerListPlus v3.4.7 (not in use)
 
 SlimeFun v4.1.7
+
+SlimefunOres v1.4.6
 
 Spigot v1.11.2
 
