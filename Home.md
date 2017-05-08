@@ -18,6 +18,8 @@ BuildTools #59
 
 Bukkit v1.11.2
 
+CCLogger v4.0.2
+
 ChatColor+ v4.7
 
 ChatControl v5.4.6
@@ -91,6 +93,8 @@ SlimeFun v4.1.7
 SlimefunOres v1.4.6
 
 Spigot v1.11.2
+
+SQLibrary v7.1
 
 Tab v5.15.0
 
