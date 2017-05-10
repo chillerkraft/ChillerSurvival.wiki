@@ -24,7 +24,7 @@ ChatColor+ v4.7
 
 ChatControl v5.4.6
 
-ChestShop #8
+ChestShop #10
 
 ChestShop Notifier #26
 
@@ -32,7 +32,7 @@ CompatNoCheatPlus #88
 
 CrackShot v0.98.5
 
-CraftBook #149
+CraftBook #152
 
 CS-CoreLib v1.5.14
 
@@ -64,7 +64,7 @@ LibsDisguises #116
 
 LockettePro v2.7.0
 
-LuckPerms #181
+LuckPerms #197
 
 mcMMO v1.5.07
 
@@ -72,7 +72,7 @@ Multiverse-Core #725
 
 MVdWPlaceholderAPI v1.0.1
 
-NoCheatPlus #1099
+NoCheatPlus #1104
 
 PlaceholderAPI v2.7.1
 
@@ -80,7 +80,7 @@ ProtocolLib #357
 
 RandomCoords v0.5.8
 
-Residence v4.6.1.4
+Residence v4.6.3.0
 
 SafeTrade v1.0.13
 
