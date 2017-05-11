@@ -78,7 +78,7 @@ PlaceholderAPI v2.7.1
 
 ProtocolLib #357
 
-RandomCoords v0.5.8
+RandomCoords v0.6.0
 
 Residence v4.6.3.0
 
